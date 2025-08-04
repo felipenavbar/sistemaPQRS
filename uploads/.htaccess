@@ -1,0 +1,17 @@
+# Proteger archivos sensibles
+<Files "*.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
+
+# Permitir solo archivos de imagen y documentos
+<FilesMatch "\.(jpg|jpeg|png|gif|pdf|doc|docx)$">
+    Order Allow,Deny
+    Allow from all
+</FilesMatch>
+
+# Denegar acceso a archivos ocultos
+<Files ".*">
+    Order Allow,Deny
+    Deny from all
+</Files> 
